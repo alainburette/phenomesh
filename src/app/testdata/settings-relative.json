@@ -1,0 +1,22 @@
+{
+  "wt": "#123456",
+  "ko": "#ABCDEF",
+  "overlap": "#0F0F0F",
+  "lines": "#C8D850",
+  "diverging": "brown_teal",
+  "sequential": "greys",
+  "cross_size_in_glyph_spacings": 0.5,
+  "cross_spacing_in_voxels": 3.0,
+  "show_crosses": false,
+  "outline": false,
+  "checker": true,
+  "smooth": true,
+  "surface_pattern": "stripes",
+  "pattern_size": 1.25,
+  "pattern_contrast": 0.6,
+  "stripe_axis": "y",
+  "show_orientation": false,
+  "export_orientation": false,
+  "show_numbers": true,
+  "export_size": "match_view"
+}

@@ -1,0 +1,51 @@
+[package]
+name = "phenomesh"
+version = "0.3.0"
+edition = "2021"
+description = "Compare two 3D surfaces of the same structure and export the figures and numbers."
+license = "GPL-3.0-or-later"
+readme = "README.md"
+publish = false
+
+[lib]
+name = "phenomesh"
+path = "src/lib.rs"
+
+[[bin]]
+name = "phenomesh"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.34", default-features = false, features = ["wgpu", "wayland", "x11", "default_fonts", "accesskit"] }
+egui = "0.34"
+egui-wgpu = "0.34"
+wgpu = "29"
+glam = "0.33"
+glamx = "0.3"
+parry3d = "0.31"
+bytemuck = { version = "1", features = ["derive"] }
+rayon = "1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+openh264 = "0.9"
+mp4 = "0.14"
+log = "0.4"
+env_logger = "0.11"
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+colorous = "1"
+ab_glyph = "0.2"
+epaint_default_fonts = "0.34"
+rfd = { version = "0.15", default-features = false, features = ["xdg-portal", "async-std"] }
+
+[dev-dependencies]
+pollster = "0.4"
+
+[lints.clippy]
+all = "warn"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3

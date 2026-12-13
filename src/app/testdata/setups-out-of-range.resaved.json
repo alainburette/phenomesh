@@ -1,0 +1,11 @@
+{
+  "setups": [
+    {
+      "name": "Loud",
+      "union_opacity": 1.5,
+      "wt_opacity": 0.5,
+      "ko_opacity": null,
+      "pattern_contrast": -0.25
+    }
+  ]
+}

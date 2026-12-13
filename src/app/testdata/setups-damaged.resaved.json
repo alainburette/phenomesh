@@ -1,0 +1,28 @@
+{
+  "setups": [
+    {
+      "name": "Good",
+      "wt": "#112233",
+      "stripe_axis": "long",
+      "show_orientation": false,
+      "voxel": 2.0,
+      "fit": "scaled"
+    },
+    {
+      "name": "Bad fields",
+      "ko": "#445566",
+      "max_gap": "auto",
+      "distance_range": "auto",
+      "contour_spacing": 0.0
+    },
+    {
+      "name": "Trimmed",
+      "view": "nested",
+      "nested_mode": "solid",
+      "distance_other_opacity": 1.0,
+      "thickness_other_opacity": 0.0,
+      "pattern_contrast": 0.5,
+      "pattern_size": 0.125
+    }
+  ]
+}

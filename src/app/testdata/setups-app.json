@@ -1,0 +1,88 @@
+{
+  "setups": [
+    {
+      "name": "Full",
+      "wt": "#010203",
+      "ko": "#C86432",
+      "overlap": "#090909",
+      "lines": "#C8D850",
+      "diverging": "brown_teal",
+      "sequential": "magma",
+      "view": "distance",
+      "nested_mode": "see_through",
+      "union_opacity": 0.25,
+      "wt_opacity": 0.75,
+      "ko_opacity": 0.1,
+      "show_wt": false,
+      "show_ko": true,
+      "distance_show": "ko",
+      "distance_other_opacity": 0.5,
+      "thickness_mode": "difference",
+      "thickness_other_opacity": 0.33333334,
+      "smooth": true,
+      "checker": true,
+      "surface_pattern": "stripes",
+      "pattern_contrast": 0.625,
+      "stripe_axis": "long",
+      "outline": false,
+      "show_crosses": false,
+      "show_orientation": false,
+      "export_orientation": true,
+      "voxel": 1.5,
+      "glyph_spacing": 9.0,
+      "cross_spacing": "auto",
+      "max_gap": 4.0,
+      "cross_size": 0.5,
+      "pattern_size": 0.2,
+      "distance_range": 0.75,
+      "contour_spacing": 0.0,
+      "fit": "as_exported",
+      "camera": {
+        "yaw": 0.5,
+        "pitch": -0.25,
+        "distance": 3.5,
+        "pan": [
+          0.125,
+          -0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "All auto",
+      "view": "nested",
+      "nested_mode": "solid",
+      "union_opacity": 0.0,
+      "wt_opacity": 1.0,
+      "surface_pattern": "checker",
+      "pattern_contrast": 0.0,
+      "stripe_axis": "x",
+      "show_orientation": true,
+      "export_orientation": false,
+      "voxel": "auto",
+      "glyph_spacing": "auto",
+      "cross_spacing": "auto",
+      "max_gap": "auto",
+      "cross_size": "auto",
+      "pattern_size": "auto",
+      "distance_range": "auto",
+      "contour_spacing": "auto",
+      "fit": "rigid"
+    },
+    {
+      "name": "Partial",
+      "lines": "by_animal",
+      "thickness_mode": "ko",
+      "pattern_contrast": 1.0,
+      "stripe_axis": "z",
+      "voxel": 0.33333334,
+      "cross_spacing": 2.0,
+      "distance_range": "auto",
+      "contour_spacing": 0.2,
+      "fit": "scaled"
+    },
+    {
+      "name": "Bare"
+    }
+  ]
+}

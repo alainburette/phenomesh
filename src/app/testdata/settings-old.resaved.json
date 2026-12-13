@@ -1,0 +1,27 @@
+{
+  "wt": "#1F3FBF",
+  "ko": "#2FA82F",
+  "overlap": "#808080",
+  "lines": "by_animal",
+  "diverging": "purple_green",
+  "sequential": "cividis",
+  "cross_size_in_glyph_spacings": null,
+  "cross_spacing_in_voxels": null,
+  "show_crosses": false,
+  "outline": true,
+  "checker": false,
+  "smooth": true,
+  "surface_pattern": "none",
+  "pattern_size": null,
+  "pattern_contrast": 0.35,
+  "stripe_axis": "long",
+  "show_orientation": true,
+  "export_orientation": true,
+  "show_numbers": true,
+  "export_size": {
+    "pixels": {
+      "width": 2400,
+      "height": 1800
+    }
+  }
+}

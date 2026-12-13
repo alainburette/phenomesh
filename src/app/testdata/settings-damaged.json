@@ -1,0 +1,22 @@
+{
+  "wt": "nonsense",
+  "ko": "#000000",
+  "overlap": 7,
+  "lines": "#abcdef",
+  "diverging": "no_such_scale",
+  "sequential": "magma",
+  "cross_size": -3,
+  "cross_spacing": "wide",
+  "show_crosses": "yes",
+  "outline": null,
+  "checker": true,
+  "smooth": 1,
+  "surface_pattern": "spots",
+  "pattern_size": 1e40,
+  "pattern_contrast": 1.5,
+  "stripe_axis": "w",
+  "show_orientation": "no",
+  "export_orientation": false,
+  "future_key": [1, 2, 3],
+  "ko": "#112233"
+}

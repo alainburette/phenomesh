@@ -1,0 +1,10 @@
+{
+  "setups": [
+    {
+      "name": "Plain",
+      "union_opacity": 1.0,
+      "show_orientation": true,
+      "voxel": "auto"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "wt": "#0072B2",
+  "ko": "#E69F00",
+  "overlap": "#B0B0B0",
+  "lines": "by_animal",
+  "diverging": "red_blue",
+  "sequential": "viridis",
+  "cross_size_in_glyph_spacings": null,
+  "cross_spacing_in_voxels": null,
+  "show_crosses": true,
+  "outline": true,
+  "checker": false,
+  "smooth": false,
+  "surface_pattern": "none",
+  "pattern_size": null,
+  "pattern_contrast": 0.35,
+  "stripe_axis": "long",
+  "show_orientation": true,
+  "export_orientation": true,
+  "show_numbers": true,
+  "export_size": "match_view"
+}

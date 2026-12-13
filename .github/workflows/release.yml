@@ -1,0 +1,70 @@
+# Pushing a tag such as v0.3.0 builds the three downloads and attaches them to a draft release.
+# Nothing is public until the draft is published by hand on the Releases page.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
+jobs:
+  draft:
+    name: Draft the release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check that the tag is the version in Cargo.toml
+        run: |
+          version="$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)"
+          if [[ "v$version" != "$GITHUB_REF_NAME" ]]; then
+            echo "tag $GITHUB_REF_NAME does not match version $version in Cargo.toml" >&2
+            exit 1
+          fi
+      - name: Create the draft, unless an earlier run did
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 ||
+            gh release create "$GITHUB_REF_NAME" --draft --verify-tag \
+              --title "Phenomesh ${GITHUB_REF_NAME#v}" \
+              --notes "Downloads for Linux, macOS and Windows. The README says how to install them."
+
+  linux:
+    name: Linux AppImage
+    needs: draft
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build in the Ubuntu 22.04 container
+        run: scripts/build-appimage-docker.sh
+      - name: Attach to the release
+        run: gh release upload "$GITHUB_REF_NAME" --clobber dist/Phenomesh-x86_64.AppImage dist/Phenomesh-x86_64.AppImage.sha256
+
+  macos:
+    name: macOS disk image
+    needs: draft
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build for Apple silicon and Intel
+        run: scripts/build-macos.sh
+      - name: Attach to the release
+        run: gh release upload "$GITHUB_REF_NAME" --clobber dist/Phenomesh-macos-universal.dmg dist/Phenomesh-macos-universal.dmg.sha256
+
+  windows:
+    name: Windows zip
+    needs: draft
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build
+        shell: pwsh
+        run: ./scripts/build-windows.ps1
+      - name: Attach to the release
+        shell: bash
+        run: gh release upload "$GITHUB_REF_NAME" --clobber dist/Phenomesh-windows-x86_64.zip dist/Phenomesh-windows-x86_64.zip.sha256

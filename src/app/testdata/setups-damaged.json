@@ -1,0 +1,14 @@
+{"setups": [
+  {"name": "Good", "wt": "#112233", "voxel": 2, "fit": "scaled", "stripe_axis": "long", "show_orientation": false},
+  "not an object",
+  {"wt": "#112233"},
+  {"name": "   "},
+  {"name": 7},
+  {"name": "Bad fields", "wt": "purple", "voxel": -1, "glyph_spacing": "wide", "max_gap": "auto",
+   "fit": "sideways", "camera": {"yaw": 1}, "union_opacity": "half", "show_wt": "yes", "ko": "#445566",
+   "future_key": [1, 2], "contour_spacing": 0, "distance_range": "auto", "stripe_axis": "w",
+   "export_orientation": 1, "cross_size": 1e40},
+  {"name": "  Trimmed  ", "pattern_contrast": 0.5, "distance_other_opacity": 1, "thickness_other_opacity": 0,
+   "pattern_size": 0.125, "view": "nested", "nested_mode": "solid"},
+  {"name": "Good", "wt": "#000000"}
+], "version": 2}

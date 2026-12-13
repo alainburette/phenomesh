@@ -1,0 +1,14 @@
+{
+  "wt": "#1F3FBF",
+  "ko": "#2FA82F",
+  "overlap": "#808080",
+  "lines": "by_animal",
+  "diverging": "purple_green",
+  "sequential": "cividis",
+  "cross_size": null,
+  "cross_spacing": 0.5,
+  "show_crosses": false,
+  "outline": true,
+  "checker": false,
+  "smooth": true
+}

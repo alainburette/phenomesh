@@ -1,0 +1,12 @@
+/target/
+# AppImage build output and cached packaging tools.
+/dist/
+# Example and exported meshes are large; tests generate their own small fixtures.
+*.stl
+# Local Claude Code plugin state.
+/.claude/
+# Local agent instructions and design-review notes.
+/CLAUDE.md
+/.impeccable/
+# Where this machine keeps the meshes for scripts/run-example-tests.sh.
+/scripts/example-tests.env

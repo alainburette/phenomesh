@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Phenomesh
+GenericName=3D Shape Comparison
+Comment=Align and compare two segmented 3D objects (STL or OBJ meshes)
+Exec=phenomesh
+Icon=phenomesh
+Terminal=false
+Categories=Graphics;Science;DataVisualization;
+Keywords=STL;mesh;segmentation;wild-type;knockout;Dice;thickness;
+StartupWMClass=phenomesh

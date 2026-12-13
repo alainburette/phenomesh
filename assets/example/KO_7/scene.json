@@ -1,0 +1,31 @@
+{
+  "atlas_identity": "perens_lsfm_mouse_20um:1.2",
+  "clip_flipped": [
+    false,
+    false,
+    false
+  ],
+  "clip_fractions": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "cmap": null,
+  "colour_mode": "atlas",
+  "export_scale": 1,
+  "field": null,
+  "field_range": null,
+  "field_scope": null,
+  "ghost_mode": null,
+  "legend": null,
+  "metric_key": null,
+  "node_ids": [
+    8
+  ],
+  "overlay_mirrored": null,
+  "overlay_mode": null,
+  "overlay_sample": null,
+  "schema": "pleiad.anatomy3d.scene/v1",
+  "statistics": null,
+  "view_preset": "isometric"
+}
