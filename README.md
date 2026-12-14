@@ -70,6 +70,10 @@ The [user manual](docs/manual.md) explains every step. Phenomesh shows the same 
 
 The example brains come from Pleiad and are built into the app. [assets/example/README.md](assets/example/README.md) says where they come from.
 
+## How to cite
+
+If you use Phenomesh in published work, cite it by its Research Resource Identifier, [RRID:SCR_029455](https://scicrunch.org/resolver/RRID:SCR_029455), and give the version you used. Each CSV file Phenomesh saves begins with its version, for example `# phenomesh 0.3.0`.
+
 ## Licence
 
 Phenomesh is free software. Copyright (C) 2026 Alain Burette.
